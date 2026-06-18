@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokemon Gen I - Pikachu</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@400;700;900&family=Barlow:wght@400;500&display=swap"
+    rel="stylesheet" />
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #1a1a2e;
+      font-family: 'Barlow', sans-serif;
+    }
+
+    .card {
+      width: 860px;
+      border-radius: 16px;
+      overflow: hidden;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      min-height: 480px;
+      position: relative;
+    }
+
+    /* LEFT PANEL */
+    .card-left {
+      background: #F5C800;
+      padding: 36px 40px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .logo {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-weight: 900;
+      font-size: 28px;
+      color: #1a1a1a;
+      text-transform: uppercase;
+      border: 3px solid #1a1a1a;
+      display: inline-block;
+      padding: 2px 12px;
+      border-radius: 4px;
+      width: fit-content;
+    }
+
+    .content-mid {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 24px 0;
+    }
+
+    .gen-label {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 13px;
+      letter-spacing: 4px;
+      color: #1a1a1a;
+      text-transform: uppercase;
+      margin-bottom: 4px;
+    }
+
+    .pokemon-name {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 76px;
+      font-weight: 900;
+      color: #1a1a1a;
+      line-height: 1;
+    }
+
+    .type-badge {
+      display: inline-block;
+      background: rgba(0, 0, 0, 0.12);
+      border-radius: 20px;
+      padding: 3px 14px;
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 11px;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: #1a1a1a;
+      font-weight: 700;
+      margin: 10px 0;
+      width: fit-content;
+    }
+
+    .description {
+      font-size: 13.5px;
+      color: #1a1a1a;
+      line-height: 1.65;
+      max-width: 280px;
+      margin-top: 8px;
+    }
+
+    .slide-count {
+      font-family: 'Barlow Condensed', sans-serif;
+      font-size: 16px;
+      color: #1a1a1a;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .slide-count::before {
+      content: '';
+      display: block;
+      width: 32px;
+      height: 2px;
+      background: #1a1a1a;
+    }
+
+    
+    .pokeball-bg {
+      position: absolute;
+      bottom: -50px;
+      left: -30px;
+      width: 220px;
+      height: 220px;
+      opacity: 0.1;
+    }
+
+    
+    .card-right {
+      background: #FFF2A8;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+    }
+
+    .hamburger {
+      position: absolute;
+      top: 28px;
+      right: 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2.5px;
+      background: #1a1a1a;
+      border-radius: 2px;
+    }
+
+    .pikachu-img {
+      width: 85%;
+      max-width: 340px;
+      position: relative;
+      z-index: 2;
+      filter: drop-shadow(0 10px 30px rgba(0, 0, 0, 0.12));
+    }
+
+  
+    .nav-dots {
+      position: absolute;
+      right: 18px;
+      top: 50%;
+      transform: translateY(-50%);
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+
+    .dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #c8a200;
+      cursor: pointer;
+      transition: background 0.2s;
+    }
+
+    .dot.active {
+      background: #1a1a1a;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="card">
+
+   
+    <div class="card-left">
+      <div class="logo">Pokémon</div>
+
+      <div class="content-mid">
+        <p class="gen-label">Pokemon Gen I</p>
+        <h1 class="pokemon-name">Pikachu</h1>
+        <span class="type-badge">⚡ Electric Type</span>
+        <p class="description">
+          Pikachu is an Electric-type Pokémon introduced
+          in Generation I. Pikachu are small, chubby,
+          and incredibly cute mouse-like Pokémon.
+          They are almost completely covered by
+          yellow fur.
+        </p>
+        <div class="slide-count">01 / 08</div>
+      </div>
+
+      
+      <svg class="pokeball-bg" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="100" cy="100" r="95" stroke="#1a1a1a" stroke-width="8" />
+        <path d="M5 100 Q5 5 100 5" stroke="#1a1a1a" stroke-width="8" fill="none" />
+        <rect x="0" y="92" width="200" height="16" fill="#1a1a1a" />
+        <circle cx="100" cy="100" r="24" stroke="#1a1a1a" stroke-width="8" fill="#FFF2A8" />
+        <circle cx="100" cy="100" r="12" stroke="#1a1a1a" stroke-width="6" fill="#F5C800" />
+      </svg>
+    </div>
+
+    
+    <div class="card-right">
+
+     
+      <div class="hamburger">
+        <span></span><span></span><span></span>
+      </div>
+
+      
+      <img class="pikachu-img"
+        src="https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png"
+        alt="Pikachu" />
+
+
+      <div class="nav-dots">
+        <div class="dot active"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+        <div class="dot"></div>
+      </div>
+
+    </div>
+  </div>
+
+</body>
+
+</html>
